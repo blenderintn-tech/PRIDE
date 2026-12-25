@@ -1,5 +1,24 @@
 # What has been made so far
 
+## 0.3.0 - 25 December 2026
+
+Both phones need this version. It cannot play with 0.1.0. Version 0.2.0 was only a test and was not released here, so its changes are included below.
+
+**New in combat**
+- Three fighting styles, Swift, Heavy and Ward, replace the left, top and right stances
+- Glowing swords with trails show each fighter's style by colour
+- Pride meter, with a strike that cannot be blocked
+- Evade by swiping the move stick twice. It replaces jumping
+- Stamina for attacks, blocks and evades
+
+**New in duels**
+- Best of five rounds, with a win count, a result screen and rematch
+- A fight camera that keeps the opponent in view
+- A message when the connection to the other phone is lost for a moment
+
+**New animations**
+- Four evade animations, to be replaced by motion capture later
+
 ## 0.1.0 - 25 December 2026
 
 First test release.
