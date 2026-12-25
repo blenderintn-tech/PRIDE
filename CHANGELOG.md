@@ -2,7 +2,7 @@
 
 ## 0.3.0 - 25 December 2026
 
-Both phones need this version. It cannot play with 0.1.0. Version 0.2.0 was only a test and was not released here, so its changes are included below.
+Both phones need this version. It cannot play with 0.1.0. It also includes everything from the 0.2.0 test build, listed below.
 
 **New in combat**
 - Three fighting styles, Swift, Heavy and Ward, replace the left, top and right stances
